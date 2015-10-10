@@ -5,12 +5,11 @@ Based on the famous HyPixel minigame. The plugin is in BETAand it might have mul
 
 ### **MENU:**
 
-[Setup](https://github.com/galaipa/SuperBuildBattle/wiki/Setup)
+[Setup](https://github.com/galaipa/SuperBuildBattle2/wiki/Setup)
 
-[Extra configuration](https://github.com/galaipa/SuperBuildBattle/wiki/Extra-configuration)
+[Extra configuration](https://github.com/galaipa/SuperBuildBattle2/wiki/Extra-configuration)
 
-[Commands and Permissions](https://github.com/galaipa/SuperBuildBattle/wiki/Commands-and-Permissions)
+[Commands and Permissions](https://github.com/galaipa/SuperBuildBattle2/wiki/Commands-and-Permissions)
 
-[Reporting a bug](https://github.com/galaipa/SuperBuildBattle/wiki/Reporting-a-BUG)
-=======
-Welcome to the SuperBuildBattle2 wiki!
+[Reporting a bug](https://github.com/galaipa/SuperBuildBattle2/wiki/Reporting-a-BUG)
+
