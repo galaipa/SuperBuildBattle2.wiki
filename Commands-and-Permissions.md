@@ -10,7 +10,7 @@
 
 **/buildbattleadmin :** Open the admin GUI
 
-**/buildbattleadmin topic [Topic] :** Add a new topic
+**/buildbattleadmin addtopic [Topic] :** Add a new topic
 
 **/buildbattleadmin removetopic [Topic] :** Remove a topic 
 
