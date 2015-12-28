@@ -17,4 +17,4 @@ The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadm
 
 Finished! You can start enjoying the game :D 
 
-With the ingame GUI setup you can already start playing but if you want more customization read the [extra configuration](https://github.com/galaipa/SuperBuildBattle/wiki/Extra-configuration) page.
+With the ingame GUI setup you can already start playing but if you want more customization read the [extra configuration](https://github.com/galaipa/SuperBuildBattle2/wiki/Extra-configuration) page.
