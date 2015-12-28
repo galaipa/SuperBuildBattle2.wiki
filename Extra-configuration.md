@@ -23,8 +23,6 @@ The plugin is avaliable in multiple languages that can be selected in the config
 - Chinese [zh] -By 4one_R-
 
 
-If you translate the plugin to an other language send it to me, so I can add it to next release!
-
 ![](http://i.imgur.com/08KLo7s.png?1)
 
 You can set the rewards of the game in the config:
@@ -37,9 +35,10 @@ You can set the rewards of the game in the config:
 
 ![Signs](https://proxy.spigotmc.org/71073d17bde3acc8876e2bb398f6a43d2306f538?url=https%3A%2F%2Fi.imgur.com%2Fq0cN9wJ.png)
 
-You can create interactive signs easily. You just have to writte [BuildBattle] in the first line and Join in the third. You can also create leave signs writting leave instead of join.
+You can create interactive signs easily. You just have to write [BuildBattle] in the first line and Join in the third. You can also create leave signs.
 
-![Sign](https://www.spigotmc.org/attachments/cartel-png.47241/)
+![Sign](http://i.imgur.com/7zIWcdW.png)
+
 ### **Commad Whitelist**
 All commands are blocked during the game, but there is a whitelist, where you can add the commands you don't want to be blocked. You can add them manually in the config, or using this commands:
 * /bbadmin cmdwhitelist add [Command with out the /]
