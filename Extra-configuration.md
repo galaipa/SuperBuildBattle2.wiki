@@ -14,7 +14,13 @@ The plugin is avaliable in multiple languages that can be selected in the config
 
 - Czech [cz] -By ypxo-
 
-- Catalan -By maariiio3-
+- Catalan [ca] -By maariiio3-
+
+- Swedish [se] -By- Amer2013- 
+
+- Dutch [nl] -By tredelijkheid-
+
+- Chinese [zh] -By 4one_R-
 
 
 If you translate the plugin to an other language send it to me, so I can add it to next release!
