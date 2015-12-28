@@ -12,4 +12,4 @@ In order to fix the problem, I need some technical information about your server
 
 4.Atach your log file
 
-**Report the bugs [here](https://github.com/galaipa/SuperBuildBattle/issues)**
+**Report the bugs [here](https://github.com/galaipa/SuperBuildBattle2/issues)**
