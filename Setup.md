@@ -1,5 +1,7 @@
 ![Setup](https://proxy.spigotmc.org/2012c95fa79305fa893f21d9d453e2f1a2266692?url=https%3A%2F%2Fi.imgur.com%2FSKAXF8I.png)
 
+### Preparing the arena
+
 The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadmin to open it. You will have to set this parametres just right clicking, with out opening the inventory.
 
 1. Time: How much time will the players have to build? 
@@ -16,5 +18,11 @@ The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadm
 
 
 Finished! You can start enjoying the game :D 
+
+### Adding themes
+
+To set the topics you can use the ingame commands:
+
+/bbadmin addtopic-removetopic-topiclist
 
 With the ingame GUI setup you can already start playing but if you want more customization read the [extra configuration](https://github.com/galaipa/SuperBuildBattle2/wiki/Extra-configuration) page.
