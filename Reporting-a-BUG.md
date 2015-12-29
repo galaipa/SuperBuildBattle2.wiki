@@ -12,4 +12,6 @@ In order to fix the problem, I need some technical information about your server
 
 4.Atach your log file
 
+WE WILL ONLY ANSWER TO PEOPLE USING Super Build Battle FROM 8.0
+
 **Report the bugs [here](https://github.com/galaipa/SuperBuildBattle2/issues)**
