@@ -1,12 +1,15 @@
 ![Commands](https://proxy.spigotmc.org/6cdf04dd1546438ca45114057969cb9009694807?url=https%3A%2F%2Fi.imgur.com%2FbzebT6O.png)
 
 **FOR USERS:**
+**Main command /buildbattle Alias: /bb**
 
 **/buildbattle join :**  Join the BuildBattle game
 
 **/buildbattle leave :** Leave the BuildBattle game
 
-**FOR ADMINS**
+**/buildbattle help :** Help menu
+
+**FOR ADMINS****Main command /buildbattleadmin Alias: /bbadmin**
 
 **/buildbattleadmin :** Open the admin GUI
 
@@ -24,8 +27,7 @@
 
 **/buildbattleadmin itemblacklist add / remove / list :** Add or remove items to the blacklist
 
-
-/buildbattle = /bb - /buildbattleadmin = /bbadmin
+**/buildbattleadmin help :** Help menu
 
 ![Permissions](https://proxy.spigotmc.org/799927a108f283963b06ddd1794ca8ba682b148f?url=https%3A%2F%2Fi.imgur.com%2FvTejwE0.png)
 
