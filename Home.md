@@ -3,7 +3,7 @@
 
 Based on the famous Hypixel minigame. The plugin is in BETA and it might have multiple errors. Little by little I will fix them. I hope you enjoy :D
 
-(THIS WIKI WILL HELP YOU JUST IF YOU ARE USING THE LAS VERCION OF SUPER BUILD BATTLE)
+(THIS WIKI WILL HELP YOU JUST IF YOU ARE USING THE LATEST VERSION OF SUPER BUILD BATTLE)
 
 ### **MENU:**
 
