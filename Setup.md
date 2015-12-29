@@ -16,6 +16,7 @@ The setup of the game is very fast and easy using an **ingame GUI**. Type /bbadm
 
 6. Arenas: Where do they have to build? You will have to set one for each player.
 
+7. Clearl Did you make a mistake? Restart with the process
 
 Finished! You can start enjoying the game :D 
 
@@ -23,6 +24,9 @@ Finished! You can start enjoying the game :D
 
 To set the topics you can use the ingame commands:
 
-/bbadmin addtopic-removetopic-topiclist
+/bbadmin 
+addtopic (topic) add a new topic to the topic list
+removetopic (topic) delete a topic from the topic list
+topiclist view the topic list
 
 With the ingame GUI setup you can already start playing but if you want more customization read the [extra configuration](https://github.com/galaipa/SuperBuildBattle2/wiki/Extra-configuration) page.
