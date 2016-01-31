@@ -22,6 +22,8 @@ The plugin is avaliable in multiple languages that can be selected in the config
 
 - Chinese [zh] -By 4one_R-
 
+- Italian [it] -By VoltaJack-
+
 
 ![](http://i.imgur.com/08KLo7s.png?1)
 
