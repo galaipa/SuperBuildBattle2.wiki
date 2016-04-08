@@ -10,7 +10,7 @@ In order to fix the problem, I need some technical information about your server
 
 3.What version of Spigot/Craftbukkit do you use? And what version of SuperBuildBattle?
 
-4.Atach your log file
+4.Atach your log file (First enable debug mode in config.yml
 
 WE WILL ONLY ANSWER TO PEOPLE USING Super Build Battle FROM 8.0
 
