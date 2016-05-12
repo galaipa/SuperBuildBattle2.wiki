@@ -25,7 +25,7 @@
 
 **/buildbattleadmin whitelistcmd add / remove / list :** Add or remove commands to the whitelist
 
-**/buildbattleadmin itemblacklist add / remove / list :** Add or remove items to the blacklist
+**/buildbattleadmin itemblacklist add / remove / list :** Add or remove items to the blacklist(You don't have to writte the item name, you have to hold it in your hand)
 
 **/buildbattleadmin help :** Help menu
 
