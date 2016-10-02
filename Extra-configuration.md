@@ -41,7 +41,7 @@ You can create interactive signs easily. You just have to write [BuildBattle] in
 
 ![Sign](http://i.imgur.com/7zIWcdW.png)
 
-### **Commad Whitelist**
+### **Command Whitelist**
 All commands are blocked during the game, but there is a whitelist, where you can add the commands you don't want to be blocked. You can add them manually in the config, or using this commands:
 * /bbadmin cmdwhitelist add [Command with out the /]
 * /bbadmin cmdwhitelist remove [Command with out the /]
